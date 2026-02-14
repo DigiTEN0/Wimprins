@@ -1,0 +1,8 @@
+
+{
+  "name": "prins-autoadviseur",
+  "version": "1.0.0",
+  "dependencies": {
+    "@google/genai": "^1.41.0"
+  }
+}
